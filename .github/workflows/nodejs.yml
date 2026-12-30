@@ -19,7 +19,7 @@ jobs:
       uses: actions/setup-node@v7.2.0
       with:
         node-version-file: '.nvmrc'
-    - uses: nanasess/setup-chromedriver@v3
+    - uses: nanasess/setup-chromedriver@v4
     - run: |
         export DISPLAY=:99
         chromedriver --url-base=/wd/hub &
